@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Biometrics appointment notice (fictional)",
+    "text": "U.S. CITIZENSHIP AND IMMIGRATION SERVICES. APPLICATION SUPPORT CENTER APPOINTMENT NOTICE. Receipt Number: ABC9990001234. Applicant: JANE SAMPLE DOE. The above application requires you to appear for biometric services. You must appear at the Application Support Center below to have your fingerprints, photograph and signature taken. DATE AND TIME OF APPOINTMENT: 03/14/2026 at 10:00 AM. LOCATION: 100 Example Street, Newark, NJ. Please bring this notice and a valid photo identification. If you fail to appear, your application may be considered abandoned and denied.",
+    "expected_keypoints": ["biometric", "fingerprint", "03/14/2026", "photo identification", "abandoned"]
+  },
+  {
+    "name": "Request for Evidence (fictional)",
+    "text": "U.S. CITIZENSHIP AND IMMIGRATION SERVICES. REQUEST FOR EVIDENCE. Receipt Number: XYZ5550009876. We need more evidence to continue processing your Form I-485. You must submit the following: proof of lawful entry, two passport-style photographs and updated proof of employment. Your response must be received by USCIS no later than 87 days from the date of this notice. If you do not respond by the deadline, we may deny your application based on the evidence we have.",
+    "expected_keypoints": ["more evidence", "I-485", "passport", "employment", "87 days", "deny"]
+  },
+  {
+    "name": "Notice to Appear in immigration court (fictional)",
+    "text": "DEPARTMENT OF HOMELAND SECURITY. NOTICE TO APPEAR. In removal proceedings under section 240 of the Immigration and Nationality Act. You are ordered to appear before an immigration judge of the United States Department of Justice at 200 Sample Plaza, New York, NY on a date to be set. You may be represented at no expense to the government by an attorney or other individual authorized to represent you. You must notify the court of any change of address using Form EOIR-33.",
+    "expected_keypoints": ["removal", "immigration judge", "attorney", "change of address", "EOIR-33"]
+  },
+  {
+    "name": "Receipt notice I-797C (fictional)",
+    "text": "U.S. CITIZENSHIP AND IMMIGRATION SERVICES. NOTICE OF ACTION. FORM I-797C. Receipt Number: LMN1112223333. Notice Type: Receipt Notice. We received your Form I-765, Application for Employment Authorization, on 01/05/2026. This notice confirms we received your application and the correct fee. Processing times vary. You can check your case status online using your receipt number. This notice does not grant any immigration status or benefit.",
+    "expected_keypoints": ["received", "I-765", "employment authorization", "01/05/2026", "does not grant"]
+  },
+  {
+    "name": "Employment authorization approval (fictional)",
+    "text": "U.S. CITIZENSHIP AND IMMIGRATION SERVICES. NOTICE OF ACTION. Notice Type: Approval Notice. Your Form I-765, Application for Employment Authorization, has been approved. Your Employment Authorization Document will be mailed to the address on file within 7 to 10 business days. The card is valid from 02/01/2026 to 01/31/2028. If you do not receive your card within 30 days, you may submit an inquiry online.",
+    "expected_keypoints": ["approved", "employment authorization document", "7 to 10 business days", "02/01/2026", "01/31/2028"]
+  }
+]
